@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Operaciones con Conjuntos</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Operaciones con Conjuntos</h1>
+
+    <!-- Inputs y selectores en scroll interno -->
+    <div class="inputs-scroll">
+      <!-- Universo -->
+      <label for="universo">Universo (ej: 1,2,3,4,5):</label>
+      <input type="text" id="universo" placeholder="Ejemplo: 1,2,3,4,5">
+
+      <!-- Cantidad de conjuntos -->
+      <label for="numConjuntos">Cantidad de conjuntos:</label>
+      <select id="numConjuntos" onchange="generarConjuntos()">
+        <option value="2">2</option>
+        <option value="3">3</option>
+        <option value="4">4</option>
+      </select>
+
+      <!-- Conjuntos dinámicos -->
+      <div id="conjuntos"></div>
+
+      <!-- Selector de conjuntos a operar -->
+      <div class="selector">
+        <label>Seleccionar conjuntos a operar:</label>
+        <div class="selectores">
+          <select id="conjunto1"></select>
+          <select id="conjunto2"></select>
+        </div>
+      </div>
+    </div>
+
+    <!-- Botones -->
+    <div class="buttons">
+      <button onclick="union()">∪ Unión</button>
+      <button onclick="interseccion()">∩ Intersección</button>
+      <button onclick="diferencia()">− Diferencia</button>
+      <button onclick="diferenciaSimetrica()">⊕ Diferencia Simétrica</button>
+      <button onclick="complemento()">Aᶜ Complemento</button>
+      <button onclick="productoEscalar()">× Producto Cartesiano</button>
+    </div>
+
+    <!-- Resultado -->
+    <div class="resultado">
+      <h2>Resultado:</h2>
+      <p id="resultado">Aquí aparecerá el resultado...</p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
